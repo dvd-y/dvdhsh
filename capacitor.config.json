@@ -1,0 +1,7 @@
+{
+  "appId": "il.co.davidy.carcheck",
+  "appName": "בדיקת רכב",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
